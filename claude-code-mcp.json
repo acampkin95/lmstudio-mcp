@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "lmstudio": {
+      "command": "node",
+      "args": ["/Users/alex/Projects/Dev/Projects/Modules/lmstudio-mcp/dist/index.js"],
+      "env": {
+        "LMSTUDIO_BASE_URL": "http://127.0.0.1:1234",
+        "PREFERRED_MODELS": "deepseek-coder,qwen-coder",
+        "CACHE_ENABLED": "true",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
